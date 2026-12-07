@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0238-product-of-array-except-self](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -64,4 +65,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
