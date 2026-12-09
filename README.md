@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0238-product-of-array-except-self](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -47,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0043-multiply-strings/) | Medium |
+| [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
