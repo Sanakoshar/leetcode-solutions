@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0392-is-subsequence](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -118,4 +120,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
