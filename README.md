@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -125,5 +127,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
