@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -44,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -111,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -154,4 +157,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
