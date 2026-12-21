@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2256-minimum-average-difference](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0043-multiply-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0043-multiply-strings/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2215-find-the-difference-of-two-arrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
