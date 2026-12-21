@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0392-is-subsequence](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -78,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1657-determine-if-two-strings-are-close](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
