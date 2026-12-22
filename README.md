@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2390-removing-stars-from-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Simulation
@@ -92,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1929-concatenation-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
