@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Stack
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1657-determine-if-two-strings-are-close](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
