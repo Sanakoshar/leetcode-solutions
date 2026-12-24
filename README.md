@@ -72,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0043-multiply-strings/) | Medium |
+| [0319-bulb-switcher](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -198,4 +199,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
