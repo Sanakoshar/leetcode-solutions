@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0649-dota2-senate](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -172,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1207-unique-number-of-occurrences](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
