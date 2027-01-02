@@ -125,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sanakoshar/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -212,6 +213,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -279,11 +281,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/Sanakoshar/leetcode-solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Sanakoshar/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
